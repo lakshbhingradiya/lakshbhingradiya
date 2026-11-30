@@ -1,10 +1,10 @@
 <h1 align="center">Hi 👋, I'm Laksh Bhingradiya</h1>
 
-<h3 align="center">Computer Engineering Student | Learning Full-Stack Development & Applied ML</h3>
+<h3 align="center">Computer Engineering Student | Full-Stack Developer | Python | Machine Learning </h3>
 
 ---
 
-I'm a Computer Engineering student at LJ University, Ahmedabad. I'm learning to build web applications and machine-learning projects, and I'm interested in how technology products reach the people who need them.
+I’m a Computer Engineering student passionate about Artificial Intelligence, Machine Learning, Python, Full Stack Development. I enjoy building practical projects, exploring emerging technologies, solving real-world problems through software, and continuously improving my technical skills.
 
 - 🌱 Learning the MERN stack and Python
 - 🤖 Exploring applied machine learning through academic projects
@@ -39,14 +39,6 @@ I'm a Computer Engineering student at LJ University, Ahmedabad. I'm learning to 
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-**YOLO People Counter**: counts people crossing a virtual line in video using YOLOv8 and OpenCV, with a Streamlit interface.
-
-**HR Pulse**: employee attrition prediction app with a React frontend, Node.js/Express backend, MongoDB, and a Django machine-learning service (Decision Tree and Random Forest). Team project.
 
 ---
 
