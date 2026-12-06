@@ -55,7 +55,6 @@ I'm a Computer Engineering student building my foundation in software developmen
 ---
 
 ## 📫 Connect with me
-## 📫 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laksh-bhingradiya)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lakshbhingradiya08@gmail.com)
