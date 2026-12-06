@@ -4,13 +4,15 @@
 
 ---
 
-I’m a Computer Engineering student passionate about Artificial Intelligence, Machine Learning, Python, Full Stack Development. I enjoy building practical projects, exploring emerging technologies, solving real-world problems through software, and continuously improving my technical skills.
+I'm a Computer Engineering student building my foundation in software development and machine learning through hands-on academic projects. I enjoy building practical projects, exploring emerging technologies, solving real-world problems through software, and continuously improving my technical skills. I'm equally curious about how technology products get positioned, communicated and grown.
 
-- 🌱 Learning the MERN stack and Python
-- 🤖 Exploring applied machine learning through academic projects
-- 📈 Curious about how tech products are positioned and grown
-- 🗣️ Comfortable in English, Hindi and Gujarati
-- 🎯 Looking for internship opportunities
+- 🌐 Building full-stack foundations with React, Node.js, Express.js and MongoDB.
+- 🧠 Applying machine learning to practical problems, from computer vision to prediction models.
+- 🐍 Strengthening Python and problem-solving skills through data structures and algorithms.
+- 🤝 Collaborating on team projects that connect frontend, backend and ML components.
+- 📈 Studying how technology products reach their users and customers.
+- 🗣️ Comfortable Communicating in English, Hindi and Gujarati.
+- 🎯 Seeking an internship to learn and contribute inside a real team.
 
 ---
 
