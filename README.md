@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Laksh Bhingradiya</h1>
 
-<h3 align="center">Computer Engineering Student | Full-Stack Developer | Python | Machine Learning </h3>
+<h3 align="center">Computer Engineering Student | Full-Stack Developer | Python Developer | AI/ML Enthusiast </h3>
 
 ---
 
